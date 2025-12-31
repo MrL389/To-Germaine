@@ -1,0 +1,4115 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #0B1026;
+}
+
+.container {
+  position: relative;
+}
+
+.valentines {
+  position: relative;
+  top: 50px;
+  cursor: pointer;
+  animation: up 3s linear infinite;
+}
+
+@keyframes up {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-30px);
+  }
+}
+
+.envelope {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  background-color: #5C0017;
+}
+
+.envelope:before {
+  background-color: #5C0017;
+  content: "";
+  position: absolute;
+  width: 212px;
+  height: 212px;
+  transform: rotate(45deg);
+  top: -105px;
+  left: 44px;
+  border-radius: 30px 0 0 0;
+}
+
+.card {
+  position: absolute;
+  background-color: #eae2b7;
+  width: 270px;
+  height: 170px;
+  top: 10px;
+  left: 15px;
+  box-shadow: -5px -5px 100px rgba(0, 0, 0, 0.4);
+}
+
+.card:before {
+  content: "";
+  position: absolute;
+  border: 3px solid #003049;
+  border-style: dotted;
+  width: 240px;
+  height: 140px;
+  left: 12px;
+  top: 12px;
+}
+
+.text {
+  position: absolute;
+  text-align: center;
+  font-size: 28px;
+  line-height: 25px;
+  top: 20px;
+  left: 65px;
+  color: #003049;
+}
+
+.heart {
+  background-color: #d62828;
+  display: inline-block;
+  height: 30px;
+  margin: 0 10px;
+  position: relative;
+  top: 117px;
+  left: 110px;
+  transform: rotate(-45deg);
+  width: 30px;
+}
+
+.heart:before,
+.heart:after {
+  content: "";
+  background-color: #d62828;
+  border-radius: 60%;
+  height: 30px;
+  position: absolute;
+  width: 30px;
+}
+
+.heart:before {
+  top: -15px;
+  left: 0;
+}
+
+.heart:after {
+  left: 15px;
+  top: 0;
+}
+
+.hearts {
+  position: absolute;
+}
+
+.one,
+.two,
+.three,
+.four,
+.five {
+  background-color: red;
+  display: inline-block;
+  height: 10px;
+  margin: 0 10px;
+  position: relative;
+  transform: rotate(-45deg);
+  width: 10px;
+  top: 50px;
+}
+
+.one:before,
+.one:after,
+.two:before,
+.two:after,
+.three:before,
+.three:after,
+.four:before,
+.four:after,
+.five:before,
+.five:after {
+  content: "";
+  background-color: red;
+  border-radius: 50%;
+  height: 10px;
+  position: absolute;
+  width: 10px;
+}
+
+.one:before,
+.two:before,
+.three:before,
+.four:before,
+.five:before {
+  top: -5px;
+  left: 0;
+}
+
+.one:after,
+.two:after,
+.three:after,
+.four:after,
+.five:after {
+  left: 5px;
+  top: 0;
+}
+
+.one {
+  left: 10px;
+  animation: heart 1s ease-out infinite;
+}
+
+.two {
+  left: 30px;
+  animation: heart 2s ease-out infinite;
+}
+
+.three {
+  left: 50px;
+  animation: heart 1.5s ease-out infinite;
+}
+
+.four {
+  left: 70px;
+  animation: heart 2.3s ease-out infinite;
+}
+
+.five {
+  left: 90px;
+  animation: heart 1.7s ease-out infinite;
+}
+
+@keyframes heart {
+  0% {
+    transform: translateY(0) rotate(-45deg) scale(0.3);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-150px) rotate(-45deg) scale(1.3);
+    opacity: 0.5;
+  }
+}
+
+.front {
+  position: absolute;
+  border-right: 180px solid #5C0017;
+  border-top: 95px solid transparent;
+  border-bottom: 100px solid transparent;
+  left: 120px;
+  top: 5px;
+  width: 0;
+  height: 0;
+  z-index: 10;
+}
+
+.front:before {
+  position: absolute;
+  content: "";
+  border-left: 300px solid #5C0017;
+  border-top: 195px solid transparent;
+  left: -120px;
+  top: -95px;
+  width: 0;
+  height: 0;
+}
+
+.shadow {
+  position: absolute;
+  width: 330px;
+  height: 25px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.3);
+  top: 265px;
+  left: -15px;
+  animation: scale 3s linear infinite;
+  z-index: -1;
+}
+
+@keyframes scale {
+  0%,
+  100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.85);
+  }
+}
+
+.wrap {
+        height: 100%;
+        transform-style: preserve-3d;
+        position: relative;
+      }
+
+      .c {
+        background: white;
+        height: 5px;
+        width: 5px;
+        position: absolute;
+        border-radius: 50%;
+      }
+
+      @keyframes shoot1 {
+        0% {
+          transform: translate3d(0, 0, 0) scale(0.1);
+        }
+        95% {
+          opacity: 1;
+        }
+        100% {
+          transform: translate3d(-218.9680171279px, -76vh, 0) scale(1);
+          opacity: 0;
+        }
+      }
+
+      .firework {
+        position: absolute;
+        top: 105%;
+        left: 50%;
+      }
+      .firework:nth-child(1) {
+        animation: shoot1 5s infinite;
+        animation-delay: 0.5s;
+      }
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(1) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(2) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(3) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(4) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(5) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(6) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(7) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(8) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(9) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(10) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(11) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(12) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(13) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(14) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(15) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(16) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(17) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(18) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(19) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(20) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(21) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(22) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(23) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(24) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(25) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(26) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(27) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(28) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(29) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(30) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(31) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(32) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(33) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(34) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(35) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(36) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(37) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(38) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(39) {
+        animation-delay: 0.5s;
+      }
+
+      .firework:nth-child(1) .c {
+        background: #ff9900;
+        box-shadow: 0 0 3px 0px rgba(255, 153, 0, 0.8);
+      }
+      .firework:nth-child(1) .c:nth-child(40) {
+        animation-delay: 0.5s;
+      }
+
+      @keyframes shoot2 {
+        0% {
+          transform: translate3d(0, 0, 0) scale(0.1);
+        }
+        95% {
+          opacity: 1;
+        }
+        100% {
+          transform: translate3d(-41.039041134px, -64vh, 0) scale(1);
+          opacity: 0;
+        }
+      }
+      .firework:nth-child(2) {
+        animation: shoot2 5s infinite;
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(1) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(2) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(3) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(4) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(5) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(6) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(7) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(8) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(9) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(10) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(11) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(12) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(13) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(14) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(15) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(16) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(17) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(18) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(19) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(20) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(21) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(22) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(23) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(24) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(25) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(26) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(27) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(28) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(29) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(30) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(31) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(32) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(33) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(34) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(35) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(36) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(37) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(38) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(39) {
+        animation-delay: 1s;
+      }
+
+      .firework:nth-child(2) .c {
+        background: #ccff00;
+        box-shadow: 0 0 3px 0px rgba(204, 255, 0, 0.8);
+      }
+      .firework:nth-child(2) .c:nth-child(40) {
+        animation-delay: 1s;
+      }
+
+      @keyframes shoot3 {
+        0% {
+          transform: translate3d(0, 0, 0) scale(0.1);
+        }
+        95% {
+          opacity: 1;
+        }
+        100% {
+          transform: translate3d(-105.9796146352px, -81vh, 0) scale(1);
+          opacity: 0;
+        }
+      }
+      .firework:nth-child(3) {
+        animation: shoot3 5s infinite;
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(1) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(2) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(3) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(4) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(5) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(6) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(7) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(8) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(9) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(10) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(11) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(12) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(13) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(14) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(15) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(16) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(17) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(18) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(19) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(20) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(21) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(22) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(23) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(24) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(25) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(26) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(27) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(28) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(29) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(30) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(31) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(32) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(33) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(34) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(35) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(36) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(37) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(38) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(39) {
+        animation-delay: 1.5s;
+      }
+
+      .firework:nth-child(3) .c {
+        background: #33ff00;
+        box-shadow: 0 0 3px 0px rgba(51, 255, 0, 0.8);
+      }
+      .firework:nth-child(3) .c:nth-child(40) {
+        animation-delay: 1.5s;
+      }
+
+      @keyframes shoot4 {
+        0% {
+          transform: translate3d(0, 0, 0) scale(0.1);
+        }
+        95% {
+          opacity: 1;
+        }
+        100% {
+          transform: translate3d(8.7830398727px, -90vh, 0) scale(1);
+          opacity: 0;
+        }
+      }
+      .firework:nth-child(4) {
+        animation: shoot4 5s infinite;
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(1) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(2) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(3) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(4) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(5) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(6) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(7) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(8) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(9) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(10) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(11) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(12) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(13) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(14) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(15) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(16) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(17) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(18) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(19) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(20) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(21) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(22) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(23) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(24) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(25) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(26) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(27) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(28) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(29) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(30) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(31) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(32) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(33) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(34) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(35) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(36) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(37) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(38) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(39) {
+        animation-delay: 2s;
+      }
+
+      .firework:nth-child(4) .c {
+        background: #00ff66;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 102, 0.8);
+      }
+      .firework:nth-child(4) .c:nth-child(40) {
+        animation-delay: 2s;
+      }
+
+      @keyframes shoot5 {
+        0% {
+          transform: translate3d(0, 0, 0) scale(0.1);
+        }
+        95% {
+          opacity: 1;
+        }
+        100% {
+          transform: translate3d(32.016371184px, -64vh, 0) scale(1);
+          opacity: 0;
+        }
+      }
+      .firework:nth-child(5) {
+        animation: shoot5 5s infinite;
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(1) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(2) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(3) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(4) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(5) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(6) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(7) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(8) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(9) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(10) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(11) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(12) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(13) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(14) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(15) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(16) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(17) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(18) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(19) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(20) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(21) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(22) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(23) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(24) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(25) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(26) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(27) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(28) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(29) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(30) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(31) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(32) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(33) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(34) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(35) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(36) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(37) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(38) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(39) {
+        animation-delay: 2.5s;
+      }
+
+      .firework:nth-child(5) .c {
+        background: aqua;
+        box-shadow: 0 0 3px 0px rgba(0, 255, 255, 0.8);
+      }
+      .firework:nth-child(5) .c:nth-child(40) {
+        animation-delay: 2.5s;
+      }
+
+      @keyframes shoot6 {
+        0% {
+          transform: translate3d(0, 0, 0) scale(0.1);
+        }
+        95% {
+          opacity: 1;
+        }
+        100% {
+          transform: translate3d(198.1907959453px, -88vh, 0) scale(1);
+          opacity: 0;
+        }
+      }
+      .firework:nth-child(6) {
+        animation: shoot6 5s infinite;
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(1) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(2) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(3) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(4) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(5) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(6) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(7) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(8) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(9) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(10) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(11) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(12) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(13) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(14) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(15) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(16) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(17) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(18) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(19) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(20) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(21) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(22) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(23) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(24) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(25) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(26) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(27) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(28) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(29) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(30) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(31) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(32) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(33) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(34) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(35) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(36) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(37) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(38) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(39) {
+        animation-delay: 3s;
+      }
+
+      .firework:nth-child(6) .c {
+        background: #0066ff;
+        box-shadow: 0 0 3px 0px rgba(0, 102, 255, 0.8);
+      }
+      .firework:nth-child(6) .c:nth-child(40) {
+        animation-delay: 3s;
+      }
+
+      @keyframes shoot7 {
+        0% {
+          transform: translate3d(0, 0, 0) scale(0.1);
+        }
+        95% {
+          opacity: 1;
+        }
+        100% {
+          transform: translate3d(1.3691242243px, -65vh, 0) scale(1);
+          opacity: 0;
+        }
+      }
+      .firework:nth-child(7) {
+        animation: shoot7 5s infinite;
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(1) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(2) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(3) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(4) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(5) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(6) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(7) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(8) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(9) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(10) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(11) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(12) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(13) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(14) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(15) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(16) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(17) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(18) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(19) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(20) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(21) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(22) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(23) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(24) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(25) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(26) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(27) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(28) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(29) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(30) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(31) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(32) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(33) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(34) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(35) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(36) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(37) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(38) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(39) {
+        animation-delay: 3.5s;
+      }
+
+      .firework:nth-child(7) .c {
+        background: #3300ff;
+        box-shadow: 0 0 3px 0px rgba(51, 0, 255, 0.8);
+      }
+      .firework:nth-child(7) .c:nth-child(40) {
+        animation-delay: 3.5s;
+      }
+
+      @keyframes shoot8 {
+        0% {
+          transform: translate3d(0, 0, 0) scale(0.1);
+        }
+        95% {
+          opacity: 1;
+        }
+        100% {
+          transform: translate3d(-123.8197063191px, -87vh, 0) scale(1);
+          opacity: 0;
+        }
+      }
+      .firework:nth-child(8) {
+        animation: shoot8 5s infinite;
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(1) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(2) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(3) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(4) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(5) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(6) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(7) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(8) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(9) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(10) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(11) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(12) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(13) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(14) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(15) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(16) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(17) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(18) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(19) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(20) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(21) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(22) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(23) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(24) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(25) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(26) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(27) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(28) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(29) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(30) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(31) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(32) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(33) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(34) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(35) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(36) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(37) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(38) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(39) {
+        animation-delay: 4s;
+      }
+
+      .firework:nth-child(8) .c {
+        background: #cc00ff;
+        box-shadow: 0 0 3px 0px rgba(204, 0, 255, 0.8);
+      }
+      .firework:nth-child(8) .c:nth-child(40) {
+        animation-delay: 4s;
+      }
+
+      @keyframes shoot9 {
+        0% {
+          transform: translate3d(0, 0, 0) scale(0.1);
+        }
+        95% {
+          opacity: 1;
+        }
+        100% {
+          transform: translate3d(-180.3564434153px, -78vh, 0) scale(1);
+          opacity: 0;
+        }
+      }
+      .firework:nth-child(9) {
+        animation: shoot9 5s infinite;
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(1) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(2) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(3) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(4) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(5) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(6) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(7) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(8) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(9) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(10) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(11) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(12) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(13) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(14) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(15) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(16) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(17) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(18) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(19) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(20) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(21) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(22) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(23) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(24) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(25) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(26) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(27) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(28) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(29) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(30) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(31) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(32) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(33) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(34) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(35) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(36) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(37) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(38) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(39) {
+        animation-delay: 4.5s;
+      }
+
+      .firework:nth-child(9) .c {
+        background: #ff0099;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 153, 0.8);
+      }
+      .firework:nth-child(9) .c:nth-child(40) {
+        animation-delay: 4.5s;
+      }
+
+      @keyframes shoot10 {
+        0% {
+          transform: translate3d(0, 0, 0) scale(0.1);
+        }
+        95% {
+          opacity: 1;
+        }
+        100% {
+          transform: translate3d(-13.9525106687px, -71vh, 0) scale(1);
+          opacity: 0;
+        }
+      }
+      .firework:nth-child(10) {
+        animation: shoot10 5s infinite;
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(1) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(2) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(3) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(4) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(5) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(6) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(7) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(8) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(9) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(10) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(11) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(12) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(13) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(14) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(15) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(16) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(17) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(18) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(19) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(20) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(21) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(22) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(23) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(24) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(25) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(26) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(27) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(28) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(29) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(30) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(31) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(32) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(33) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(34) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(35) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(36) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(37) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(38) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(39) {
+        animation-delay: 5s;
+      }
+
+      .firework:nth-child(10) .c {
+        background: red;
+        box-shadow: 0 0 3px 0px rgba(255, 0, 0, 0.8);
+      }
+      .firework:nth-child(10) .c:nth-child(40) {
+        animation-delay: 5s;
+      }
+
+      @keyframes explode1 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-0.0291763485px, -6.2096981798px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(1) {
+        animation: explode1 5s infinite linear;
+      }
+
+      @keyframes explode2 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(21.1477630537px, -3.2014376687px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(2) {
+        animation: explode2 5s infinite linear;
+      }
+
+      @keyframes explode3 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(6.5652976843px, 9.3766487255px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(3) {
+        animation: explode3 5s infinite linear;
+      }
+
+      @keyframes explode4 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-71.0759333892px, 1.4153954934px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(4) {
+        animation: explode4 5s infinite linear;
+      }
+
+      @keyframes explode5 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-10.5450516143px, 39.3743389858px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(5) {
+        animation: explode5 5s infinite linear;
+      }
+
+      @keyframes explode6 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(1.2429613643px, 14.3465866672px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(6) {
+        animation: explode6 5s infinite linear;
+      }
+
+      @keyframes explode7 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(0.8878204408px, 123.2450815776px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(7) {
+        animation: explode7 5s infinite linear;
+      }
+
+      @keyframes explode8 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-41.0392870441px, -49.0648615128px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(8) {
+        animation: explode8 5s infinite linear;
+      }
+
+      @keyframes explode9 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-43.7030309304px, -79.5507438122px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(9) {
+        animation: explode9 5s infinite linear;
+      }
+
+      @keyframes explode10 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-18.0072672983px, -24.0816094951px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(10) {
+        animation: explode10 5s infinite linear;
+      }
+
+      @keyframes explode11 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-17.1452880644px, 32.1052655238px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(11) {
+        animation: explode11 5s infinite linear;
+      }
+
+      @keyframes explode12 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(10.9888642268px, 130.3543853146px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(12) {
+        animation: explode12 5s infinite linear;
+      }
+
+      @keyframes explode13 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(0.8211841389px, 90.8771524558px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(13) {
+        animation: explode13 5s infinite linear;
+      }
+
+      @keyframes explode14 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(56.1585692021px, -123.6944376081px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(14) {
+        animation: explode14 5s infinite linear;
+      }
+
+      @keyframes explode15 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(8.4055315799px, -1.3144154249px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(15) {
+        animation: explode15 5s infinite linear;
+      }
+
+      @keyframes explode16 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(58.9447128703px, 99.4105137622px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(16) {
+        animation: explode16 5s infinite linear;
+      }
+
+      @keyframes explode17 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(21.3324555248px, 56.477183588px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(17) {
+        animation: explode17 5s infinite linear;
+      }
+
+      @keyframes explode18 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(15.4504963187px, 43.8317169191px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(18) {
+        animation: explode18 5s infinite linear;
+      }
+
+      @keyframes explode19 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(6.5545370554px, 7.4541014712px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(19) {
+        animation: explode19 5s infinite linear;
+      }
+
+      @keyframes explode20 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(8.1449103736px, -1.1379012896px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(20) {
+        animation: explode20 5s infinite linear;
+      }
+
+      @keyframes explode21 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-17.9863317742px, -4.2480620937px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(21) {
+        animation: explode21 5s infinite linear;
+      }
+
+      @keyframes explode22 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-10.8579959622px, 99.6270007723px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(22) {
+        animation: explode22 5s infinite linear;
+      }
+
+      @keyframes explode23 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(22.5258452419px, 3.1289427832px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(23) {
+        animation: explode23 5s infinite linear;
+      }
+
+      @keyframes explode24 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(48.5903802792px, -20.3205077285px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(24) {
+        animation: explode24 5s infinite linear;
+      }
+
+      @keyframes explode25 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(10.6819619254px, 0.5765007374px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(25) {
+        animation: explode25 5s infinite linear;
+      }
+
+      @keyframes explode26 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-6.5339802933px, -12.2159678187px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(26) {
+        animation: explode26 5s infinite linear;
+      }
+
+      @keyframes explode27 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-22.3894209854px, 5.9943041735px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(27) {
+        animation: explode27 5s infinite linear;
+      }
+
+      @keyframes explode28 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(66.0866479682px, -106.014953915px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(28) {
+        animation: explode28 5s infinite linear;
+      }
+
+      @keyframes explode29 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(95.5302652203px, 47.0090265214px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(29) {
+        animation: explode29 5s infinite linear;
+      }
+
+      @keyframes explode30 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(29.358864944px, -23.1379133704px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(30) {
+        animation: explode30 5s infinite linear;
+      }
+
+      @keyframes explode31 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(5.3854379587px, -107.6682039552px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(31) {
+        animation: explode31 5s infinite linear;
+      }
+
+      @keyframes explode32 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(14.4035255063px, -57.0052268514px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(32) {
+        animation: explode32 5s infinite linear;
+      }
+
+      @keyframes explode33 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(34.8869014562px, -0.1555419719px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(33) {
+        animation: explode33 5s infinite linear;
+      }
+
+      @keyframes explode34 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(66.1475062941px, 16.3340151928px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(34) {
+        animation: explode34 5s infinite linear;
+      }
+
+      @keyframes explode35 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(42.7453918684px, -1.7289667752px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(35) {
+        animation: explode35 5s infinite linear;
+      }
+
+      @keyframes explode36 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-109.4523567554px, 118.2962703699px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(36) {
+        animation: explode36 5s infinite linear;
+      }
+
+      @keyframes explode37 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(61.648584456px, 33.2719038543px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(37) {
+        animation: explode37 5s infinite linear;
+      }
+
+      @keyframes explode38 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-15.46210866px, -46.2815677945px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(38) {
+        animation: explode38 5s infinite linear;
+      }
+
+      @keyframes explode39 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(-54.9903849125px, 8.1421756629px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(39) {
+        animation: explode39 5s infinite linear;
+      }
+
+      @keyframes explode40 {
+        60% {
+          transform: translate3d(0, 0, 0) scale(1);
+        }
+        100% {
+          transform: translate3d(19.2758364629px, 57.8789523554px, 0) scale(0.1);
+        }
+      }
+      .c:nth-child(40) {
+        animation: explode40 5s infinite linear;
+      }
